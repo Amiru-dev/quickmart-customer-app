@@ -1,0 +1,111 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="240dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#0D4CAF50"
+        android:pathData="M120,120m-110,0a110,110 0,1 1,220 0a110,110 0,1 1,-220 0" />
+
+    <!-- Inner Circle -->
+    <path
+        android:fillColor="#1A4CAF50"
+        android:pathData="M120,120m-85,0a85,85 0,1 1,170 0a85,85 0,1 1,-170 0" />
+
+    <!-- Cart Body -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M65,85 L75,85 L95,145 L175,145 L185,100 L85,100"
+        android:strokeWidth="4"
+        android:strokeColor="#4CAF50"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Cart Handle -->
+    <path
+        android:pathData="M65,85 L55,70"
+        android:strokeWidth="4"
+        android:strokeColor="#4CAF50"
+        android:strokeLineCap="round" />
+
+    <!-- Cart Body Fill (semi-transparent) -->
+    <path
+        android:fillColor="#334CAF50"
+        android:pathData="M80,100 L90,140 L170,140 L180,100 Z" />
+
+    <!-- Cart Wheel Left -->
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M105,155m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M105,155m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+
+    <!-- Cart Wheel Right -->
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M160,155m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M160,155m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+
+    <!-- Sad Face on Cart -->
+    <!-- Left Eye -->
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M115,115m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+
+    <!-- Right Eye -->
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M145,115m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+
+    <!-- Sad Mouth -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M118,132 Q130,124 142,132"
+        android:strokeWidth="3"
+        android:strokeColor="#388E3C"
+        android:strokeLineCap="round" />
+
+    <!-- Sparkle Top Right -->
+    <path
+        android:pathData="M185,55 L185,45 M180,50 L190,50"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FF9800"
+        android:strokeLineCap="round" />
+
+    <!-- Sparkle Top Left -->
+    <path
+        android:pathData="M60,50 L60,40 M55,45 L65,45"
+        android:strokeWidth="2"
+        android:strokeColor="#FF9800"
+        android:strokeLineCap="round" />
+
+    <!-- Floating Dots -->
+    <path
+        android:fillColor="#C8E6C9"
+        android:pathData="M45,100m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+    <path
+        android:fillColor="#C8E6C9"
+        android:pathData="M195,80m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#C8E6C9"
+        android:pathData="M190,135m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+    <path
+        android:fillColor="#C8E6C9"
+        android:pathData="M50,140m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+
+    <!-- Question Mark -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M170,65 Q170,55 178,55 Q186,55 186,63 Q186,68 178,70 L178,75"
+        android:strokeWidth="3"
+        android:strokeColor="#FF9800"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M178,80m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+</vector>

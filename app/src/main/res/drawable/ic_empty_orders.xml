@@ -1,0 +1,84 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#0D4CAF50"
+        android:pathData="M100,100m-90,0a90,90 0,1 1,180 0a90,90 0,1 1,-180 0" />
+
+    <path
+        android:fillColor="#1A4CAF50"
+        android:pathData="M100,100m-65,0a65,65 0,1 1,130 0a65,65 0,1 1,-130 0" />
+
+    <!-- Clipboard Body -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M70,50 L130,50 C133,50 135,52 135,55 L135,155 C135,158 133,160 130,160 L70,160 C67,160 65,158 65,155 L65,55 C65,52 67,50 70,50 Z" />
+
+    <!-- Clipboard Clip -->
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M88,45 L112,45 C114,45 115,46 115,48 L115,55 L85,55 L85,48 C85,46 86,45 88,45 Z" />
+
+    <!-- Clipboard Inner (White) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M72,60 L128,60 L128,155 L72,155 Z" />
+
+    <!-- Lines on clipboard -->
+    <path
+        android:pathData="M82,75 L118,75"
+        android:strokeWidth="3"
+        android:strokeColor="#E0E0E0"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M82,90 L110,90"
+        android:strokeWidth="3"
+        android:strokeColor="#E0E0E0"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M82,105 L115,105"
+        android:strokeWidth="3"
+        android:strokeColor="#E0E0E0"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M82,120 L105,120"
+        android:strokeWidth="3"
+        android:strokeColor="#E0E0E0"
+        android:strokeLineCap="round" />
+
+    <!-- Magnifying glass -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M145,130m-15,0a15,15 0,1 1,30 0a15,15 0,1 1,-30 0"
+        android:strokeWidth="4"
+        android:strokeColor="#FF9800" />
+    <path
+        android:pathData="M156,141 L168,153"
+        android:strokeWidth="4"
+        android:strokeColor="#FF9800"
+        android:strokeLineCap="round" />
+
+    <!-- Sparkles -->
+    <path
+        android:pathData="M50,70 L50,60 M45,65 L55,65"
+        android:strokeWidth="2"
+        android:strokeColor="#FF9800"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M155,55 L155,48 M151,51 L159,51"
+        android:strokeWidth="2"
+        android:strokeColor="#C8E6C9"
+        android:strokeLineCap="round" />
+
+    <!-- Dots -->
+    <path
+        android:fillColor="#C8E6C9"
+        android:pathData="M40,110m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#C8E6C9"
+        android:pathData="M170,85m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+</vector>

@@ -1,0 +1,144 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="280dp"
+    android:height="280dp"
+    android:viewportWidth="280"
+    android:viewportHeight="280">
+
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#0D4CAF50"
+        android:pathData="M140,140m-130,0a130,130 0,1 1,260 0a130,130 0,1 1,-260 0" />
+    <path
+        android:fillColor="#1A4CAF50"
+        android:pathData="M140,140m-100,0a100,100 0,1 1,200 0a100,100 0,1 1,-200 0" />
+
+    <!-- Phone Body -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M100,50 L180,50 C185,50 188,53 188,58 L188,222 C188,227 185,230 180,230 L100,230 C95,230 92,227 92,222 L92,58 C92,53 95,50 100,50 Z" />
+
+    <!-- Phone Screen -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M98,65 L182,65 L182,215 L98,215 Z" />
+
+    <!-- Phone Top -->
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M125,57 L155,57 C157,57 158,58 158,59 C158,60 157,61 155,61 L125,61 C123,61 122,60 122,59 C122,58 123,57 125,57 Z" />
+
+    <!-- Phone Bottom -->
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M140,222m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+
+    <!-- Product Card 1 on screen -->
+    <path
+        android:fillColor="#E8F5E9"
+        android:pathData="M103,72 L137,72 C138,72 139,73 139,74 L139,120 C139,121 138,122 137,122 L103,122 C102,122 101,121 101,120 L101,74 C101,73 102,72 103,72 Z" />
+
+    <!-- Product image placeholder 1 -->
+    <path
+        android:fillColor="#C8E6C9"
+        android:pathData="M101,72 L139,72 L139,100 L101,100 Z" />
+
+    <!-- Product Card 2 on screen -->
+    <path
+        android:fillColor="#FFF3E0"
+        android:pathData="M143,72 L177,72 C178,72 179,73 179,74 L179,120 C179,121 178,122 177,122 L143,122 C142,122 141,121 141,120 L141,74 C141,73 142,72 143,72 Z" />
+
+    <!-- Product image placeholder 2 -->
+    <path
+        android:fillColor="#FFE0B2"
+        android:pathData="M141,72 L179,72 L179,100 L141,100 Z" />
+
+    <!-- Product Card 3 on screen -->
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M103,127 L137,127 C138,127 139,128 139,129 L139,175 C139,176 138,177 137,177 L103,177 C102,177 101,176 101,175 L101,129 C101,128 102,127 103,127 Z" />
+
+    <!-- Product image placeholder 3 -->
+    <path
+        android:fillColor="#BBDEFB"
+        android:pathData="M101,127 L139,127 L139,155 L101,155 Z" />
+
+    <!-- Product Card 4 on screen -->
+    <path
+        android:fillColor="#FCE4EC"
+        android:pathData="M143,127 L177,127 C178,127 179,128 179,129 L179,175 C179,176 178,177 177,177 L143,177 C142,177 141,176 141,175 L141,129 C141,128 142,127 143,127 Z" />
+
+    <!-- Product image placeholder 4 -->
+    <path
+        android:fillColor="#F8BBD0"
+        android:pathData="M141,127 L179,127 L179,155 L141,155 Z" />
+
+    <!-- Price tags -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M105,105 L125,105 C126,105 126,106 126,107 L126,112 C126,113 126,114 125,114 L105,114 C104,114 104,113 104,112 L104,107 C104,106 104,105 105,105 Z" />
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M145,105 L165,105 C166,105 166,106 166,107 L166,112 C166,113 166,114 165,114 L145,114 C144,114 144,113 144,112 L144,107 C144,106 144,105 145,105 Z" />
+
+    <!-- Search bar on screen -->
+    <path
+        android:fillColor="#F5F5F5"
+        android:pathData="M101,185 L179,185 C180,185 181,186 181,187 L181,195 C181,196 180,197 179,197 L101,197 C100,197 99,196 99,195 L99,187 C99,186 100,185 101,185 Z" />
+
+    <!-- Search icon -->
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M110,191m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+
+    <!-- Magnifying glass floating -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M55,80m-18,0a18,18 0,1 1,36 0a18,18 0,1 1,-36 0" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M55,80m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0"
+        android:strokeWidth="3"
+        android:strokeColor="#FFFFFF" />
+    <path
+        android:pathData="M62,87 L70,95"
+        android:strokeWidth="3"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+
+    <!-- Shopping bag floating -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M220,160 L240,160 L243,185 L217,185 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M225,160 C225,153 228,148 230,148 C232,148 235,153 235,160"
+        android:strokeWidth="2.5"
+        android:strokeColor="#388E3C"
+        android:strokeLineCap="round" />
+
+    <!-- Sparkles -->
+    <path
+        android:pathData="M50,180 L50,172 M46,176 L54,176"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FF9800"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M225,70 L225,63 M221,66 L229,66"
+        android:strokeWidth="2"
+        android:strokeColor="#C8E6C9"
+        android:strokeLineCap="round" />
+
+    <!-- Dots -->
+    <path
+        android:fillColor="#C8E6C9"
+        android:pathData="M40,120m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+    <path
+        android:fillColor="#C8E6C9"
+        android:pathData="M245,200m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M65,220m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#C8E6C9"
+        android:pathData="M230,120m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+</vector>

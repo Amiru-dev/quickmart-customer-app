@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#FF4CAF50</color>
+    <color name="primary_dark">#FF388E3C</color>
+    <color name="primary_light">#FF1B3A1B</color>
+    <color name="accent">#FFFF9800</color>
+
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#FFB0B0B0</color>
+    <color name="text_hint">#FF757575</color>
+    <color name="background">#FF121212</color>
+    <color name="card_background">#FF1E1E1E</color>
+    <color name="divider">#FF2C2C2C</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <color name="status_pending">#FFFFB300</color>
+    <color name="status_confirmed">#FF2196F3</color>
+    <color name="status_delivered">#FF4CAF50</color>
+    <color name="status_cancelled">#FFF44336</color>
+
+    <color name="star_filled">#FFFFC107</color>
+    <color name="star_empty">#FF424242</color>
+
+    <color name="success">#FF4CAF50</color>
+    <color name="error">#FFF44336</color>
+    <color name="warning">#FFFFB300</color>
+    <color name="info">#FF2196F3</color>
+
+    <color name="shimmer_base">#FF2C2C2C</color>
+    <color name="shimmer_highlight">#FF3C3C3C</color>
+
+    <color name="bottom_nav_selected">#FF4CAF50</color>
+    <color name="bottom_nav_unselected">#FF757575</color>
+</resources>

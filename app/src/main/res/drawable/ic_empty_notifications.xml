@@ -1,0 +1,76 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#0D4CAF50"
+        android:pathData="M100,100m-90,0a90,90 0,1 1,180 0a90,90 0,1 1,-180 0" />
+
+    <path
+        android:fillColor="#1A4CAF50"
+        android:pathData="M100,100m-65,0a65,65 0,1 1,130 0a65,65 0,1 1,-130 0" />
+
+    <!-- Bell Body -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M100,50 C80,50 65,65 65,85 L65,110 L55,120 L55,125 L145,125 L145,120 L135,110 L135,85 C135,65 120,50 100,50 Z" />
+
+    <!-- Bell Inner -->
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M100,55 C83,55 70,68 70,85 L70,108 L62,118 L138,118 L130,108 L130,85 C130,68 117,55 100,55 Z" />
+
+    <!-- Bell Shine -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M82,75 C82,68 88,62 95,62"
+        android:strokeWidth="3"
+        android:strokeColor="#66FFFFFF"
+        android:strokeLineCap="round" />
+
+    <!-- Bell Bottom -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M90,125 L90,130 C90,136 95,140 100,140 C105,140 110,136 110,130 L110,125 Z" />
+
+    <!-- ZZZ (sleeping) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M140,60 L155,60 L140,72 L155,72"
+        android:strokeWidth="3"
+        android:strokeColor="#FF9800"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M155,45 L165,45 L155,54 L165,54"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FF9800"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Dots -->
+    <path
+        android:fillColor="#C8E6C9"
+        android:pathData="M45,80m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+    <path
+        android:fillColor="#C8E6C9"
+        android:pathData="M160,100m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#C8E6C9"
+        android:pathData="M50,120m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M40,95m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+
+    <!-- Sparkle -->
+    <path
+        android:pathData="M45,55 L45,47 M41,51 L49,51"
+        android:strokeWidth="2"
+        android:strokeColor="#C8E6C9"
+        android:strokeLineCap="round" />
+</vector>

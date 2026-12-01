@@ -1,0 +1,60 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#1A4CAF50"
+        android:pathData="M60,60m-55,0a55,55 0,1 1,110 0a55,55 0,1 1,-110 0" />
+
+    <!-- Card Body -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M20,35 L100,35 C103,35 105,37 105,40 L105,80 C105,83 103,85 100,85 L20,85 C17,85 15,83 15,80 L15,40 C15,37 17,35 20,35 Z" />
+
+    <!-- Card Stripe -->
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M15,48 L105,48 L105,58 L15,58 Z" />
+
+    <!-- Card Chip -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M28,63 L42,63 C44,63 45,64 45,66 L45,74 C45,76 44,77 42,77 L28,77 C26,77 25,76 25,74 L25,66 C25,64 26,63 28,63 Z" />
+
+    <!-- Chip lines -->
+    <path
+        android:pathData="M30,63 L30,77 M35,63 L35,77 M40,63 L40,77"
+        android:strokeWidth="0.5"
+        android:strokeColor="#FFC107" />
+
+    <!-- Card number dots -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M55,70m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M63,70m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M71,70m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M79,70m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+
+    <!-- Checkmark circle -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M90,25m-15,0a15,15 0,1 1,30 0a15,15 0,1 1,-30 0" />
+
+    <!-- Checkmark -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M83,25 L88,30 L97,20"
+        android:strokeWidth="3"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

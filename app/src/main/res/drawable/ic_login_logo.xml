@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#1A4CAF50"
+        android:pathData="M60,60m-55,0a55,55 0,1 1,110 0a55,55 0,1 1,-110 0" />
+
+    <!-- Inner Circle -->
+    <path
+        android:fillColor="#334CAF50"
+        android:pathData="M60,60m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0" />
+
+    <!-- Cart Body -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M28,35 L36,35 L46,70 L88,70 L94,42 L40,42"
+        android:strokeWidth="4.5"
+        android:strokeColor="#4CAF50"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Cart Handle -->
+    <path
+        android:pathData="M28,35 L22,26"
+        android:strokeWidth="4.5"
+        android:strokeColor="#4CAF50"
+        android:strokeLineCap="round" />
+
+    <!-- Cart Fill -->
+    <path
+        android:fillColor="#1A4CAF50"
+        android:pathData="M40,44 L48,67 L85,67 L91,44 Z" />
+
+    <!-- Cart Wheel Left -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M53,76m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+    <path
+        android:fillColor="#E8F5E9"
+        android:pathData="M53,76m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" />
+
+    <!-- Cart Wheel Right -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M82,76m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+    <path
+        android:fillColor="#E8F5E9"
+        android:pathData="M82,76m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" />
+
+    <!-- Leaf -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M70,28 Q80,18 86,26 Q78,34 70,28" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M70,28 Q77,26 83,22"
+        android:strokeWidth="1"
+        android:strokeColor="#388E3C"
+        android:strokeLineCap="round" />
+
+    <!-- Item in cart 1 -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M48,48 L62,48 L62,60 L48,60 Z" />
+
+    <!-- Item in cart 2 -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M66,48 L80,48 L80,60 L66,60 Z" />
+
+    <!-- Q Badge -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M90,22m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M90,22m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFFFFF" />
+    <path
+        android:pathData="M93,25 L98,30"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+
+    <!-- Sparkle -->
+    <path
+        android:pathData="M100,50 L100,44 M97,47 L103,47"
+        android:strokeWidth="2"
+        android:strokeColor="#4CAF50"
+        android:strokeLineCap="round" />
+
+    <!-- Dots -->
+    <path
+        android:fillColor="#C8E6C9"
+        android:pathData="M18,55m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#C8E6C9"
+        android:pathData="M105,65m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+</vector>

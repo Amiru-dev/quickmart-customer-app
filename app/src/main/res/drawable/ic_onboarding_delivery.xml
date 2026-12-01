@@ -1,0 +1,159 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="280dp"
+    android:height="280dp"
+    android:viewportWidth="280"
+    android:viewportHeight="280">
+
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#0D4CAF50"
+        android:pathData="M140,140m-130,0a130,130 0,1 1,260 0a130,130 0,1 1,-260 0" />
+    <path
+        android:fillColor="#1A4CAF50"
+        android:pathData="M140,140m-100,0a100,100 0,1 1,200 0a100,100 0,1 1,-200 0" />
+
+    <!-- House -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M180,130 L220,105 L260,130 L260,195 L230,195 L230,165 L210,165 L210,195 L180,195 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M175,130 L220,100 L265,130"
+        android:strokeWidth="4"
+        android:strokeColor="#F57C00"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#FFF3E0"
+        android:pathData="M190,140 L205,140 L205,155 L190,155 Z" />
+    <path
+        android:fillColor="#FFF3E0"
+        android:pathData="M235,140 L250,140 L250,155 L235,155 Z" />
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M210,165 L230,165 L230,195 L210,195 Z" />
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M228,178m-2,0a2,2 0,1 1,4 0a2,4 0,1 1,-4 0" />
+
+    <!-- Door step -->
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M205,195 L235,195 L235,200 L205,200 Z" />
+
+    <!-- Delivery person -->
+    <!-- Head -->
+    <path
+        android:fillColor="#FFE0B2"
+        android:pathData="M95,95m-15,0a15,15 0,1 1,30 0a15,15 0,1 1,-30 0" />
+    <!-- Cap -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M80,90 L110,90 L108,82 C108,82 102,78 95,78 C88,78 82,82 82,82 Z" />
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M78,90 L112,90 L112,93 L78,93 Z" />
+    <!-- Body -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M80,110 L110,110 L115,170 L75,170 Z" />
+    <!-- Arms -->
+    <path
+        android:pathData="M80,115 L60,140"
+        android:strokeWidth="6"
+        android:strokeColor="#4CAF50"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M110,115 L135,135"
+        android:strokeWidth="6"
+        android:strokeColor="#4CAF50"
+        android:strokeLineCap="round" />
+    <!-- Legs -->
+    <path
+        android:pathData="M85,170 L80,210"
+        android:strokeWidth="6"
+        android:strokeColor="#1565C0"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M105,170 L110,210"
+        android:strokeWidth="6"
+        android:strokeColor="#1565C0"
+        android:strokeLineCap="round" />
+    <!-- Shoes -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M73,208 L85,208 L85,215 L73,215 Z" />
+    <path
+        android:fillColor="#212121"
+        android:pathData="M105,208 L117,208 L117,215 L105,215 Z" />
+
+    <!-- Package in hand -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M125,120 L165,120 L165,155 L125,155 Z" />
+    <path
+        android:fillColor="#6D4C41"
+        android:pathData="M125,120 L145,110 L185,110 L165,120 Z" />
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M165,120 L185,110 L185,145 L165,155 Z" />
+    <!-- Tape on box -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M140,120 L150,120 L150,155 L140,155 Z" />
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M140,120 L150,110 L160,110 L150,120 Z" />
+
+    <!-- Checkmark badge -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M170,85m-18,0a18,18 0,1 1,36 0a18,18 0,1 1,-36 0" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M162,85 L168,91 L180,78"
+        android:strokeWidth="4"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Speed lines -->
+    <path
+        android:pathData="M40,130 L65,130"
+        android:strokeWidth="3"
+        android:strokeColor="#4CAF50"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M30,145 L55,145"
+        android:strokeWidth="2.5"
+        android:strokeColor="#81C784"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M35,160 L60,160"
+        android:strokeWidth="2"
+        android:strokeColor="#A5D6A7"
+        android:strokeLineCap="round" />
+
+    <!-- Sparkles -->
+    <path
+        android:pathData="M250,80 L250,72 M246,76 L254,76"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FF9800"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M30,80 L30,73 M26,76 L34,76"
+        android:strokeWidth="2"
+        android:strokeColor="#C8E6C9"
+        android:strokeLineCap="round" />
+
+    <!-- Dots -->
+    <path
+        android:fillColor="#C8E6C9"
+        android:pathData="M255,170m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M25,200m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#C8E6C9"
+        android:pathData="M50,55m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+</vector>

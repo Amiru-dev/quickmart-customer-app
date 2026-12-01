@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#FF4CAF50</color>
+    <color name="primary_dark">#FF388E3C</color>
+    <color name="primary_light">#FFC8E6C9</color>
+    <color name="accent">#FFFF9800</color>
+    <color name="accent_dark">#FFF57C00</color>
+
+    <color name="gradient_start">#FF4CAF50</color>
+    <color name="gradient_end">#FF2E7D32</color>
+    <color name="gradient_accent_start">#FFFF9800</color>
+    <color name="gradient_accent_end">#FFF57C00</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="text_primary">#FF212121</color>
+    <color name="text_secondary">#FF757575</color>
+    <color name="text_hint">#FFBDBDBD</color>
+    <color name="background">#FFF5F5F5</color>
+    <color name="card_background">#FFFFFFFF</color>
+    <color name="divider">#FFE0E0E0</color>
+
+    <color name="status_pending">#FFFFB300</color>
+    <color name="status_confirmed">#FF2196F3</color>
+    <color name="status_delivered">#FF4CAF50</color>
+    <color name="status_cancelled">#FFF44336</color>
+
+    <color name="star_filled">#FFFFC107</color>
+    <color name="star_empty">#FFE0E0E0</color>
+
+    <color name="success">#FF4CAF50</color>
+    <color name="error">#FFF44336</color>
+    <color name="warning">#FFFFB300</color>
+    <color name="info">#FF2196F3</color>
+
+    <color name="shimmer_base">#FFE0E0E0</color>
+    <color name="shimmer_highlight">#FFF5F5F5</color>
+
+    <color name="bottom_nav_selected">#FF4CAF50</color>
+    <color name="bottom_nav_unselected">#FF9E9E9E</color>
+</resources>

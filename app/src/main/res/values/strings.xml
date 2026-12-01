@@ -1,0 +1,104 @@
+<resources>
+    <string name="app_name">QuickMart</string>
+    <string name="company_name">SparkFlow Pvt Ltd</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Welcome to QuickMart</string>
+    <string name="onboarding_desc_1">Browse through hundreds of fresh groceries and daily essentials from your local store</string>
+    <string name="onboarding_title_2">Easy Ordering</string>
+    <string name="onboarding_desc_2">Add items to cart, apply promo codes, and checkout securely with multiple payment options</string>
+    <string name="onboarding_title_3">Live Tracking</string>
+    <string name="onboarding_desc_3">Track your delivery rider in real-time on the map and get live ETA updates</string>
+    <string name="onboarding_title_4">Fast Delivery</string>
+    <string name="onboarding_desc_4">Get your groceries delivered to your doorstep quickly and safely</string>
+
+    <!-- Auth -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="first_name">First Name</string>
+    <string name="last_name">Last Name</string>
+    <string name="enter_otp">Enter OTP</string>
+    <string name="verify">Verify</string>
+    <string name="resend_otp">Resend OTP</string>
+    <string name="skip">Skip</string>
+    <string name="next">Next</string>
+    <string name="get_started">Get Started</string>
+    <string name="already_registered">Already have an account? Login</string>
+    <string name="no_account">Don\'t have an account? Register</string>
+
+    <!-- Home -->
+    <string name="home">Home</string>
+    <string name="categories">Categories</string>
+    <string name="cart">Cart</string>
+    <string name="orders">Orders</string>
+    <string name="profile">Profile</string>
+    <string name="search_products">Search products...</string>
+    <string name="featured_products">Featured Products</string>
+    <string name="all_categories">All Categories</string>
+    <string name="see_all">See All</string>
+
+    <!-- Product -->
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="add_to_wishlist">Add to Wishlist</string>
+    <string name="out_of_stock">Out of Stock</string>
+    <string name="in_stock">In Stock</string>
+    <string name="description">Description</string>
+    <string name="reviews">Reviews</string>
+    <string name="rating">Rating</string>
+
+    <!-- Cart -->
+    <string name="your_cart">Your Cart</string>
+    <string name="empty_cart">Your cart is empty</string>
+    <string name="checkout">Checkout</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="delivery_charge">Delivery Charge</string>
+    <string name="discount">Discount</string>
+    <string name="total">Total</string>
+    <string name="apply_promo">Apply Promo Code</string>
+    <string name="proceed_to_checkout">Proceed to Checkout</string>
+
+    <!-- Orders -->
+    <string name="my_orders">My Orders</string>
+    <string name="order_details">Order Details</string>
+    <string name="track_order">Track Order</string>
+    <string name="reorder">Reorder</string>
+    <string name="invoice">Invoice</string>
+    <string name="rate_order">Rate Order</string>
+    <string name="no_orders">No orders yet</string>
+
+    <!-- Payment -->
+    <string name="payment_method">Payment Method</string>
+    <string name="pay_online">Pay Online</string>
+    <string name="cash_on_delivery">Cash on Delivery</string>
+    <string name="place_order">Place Order</string>
+
+    <!-- Profile -->
+    <string name="edit_profile">Edit Profile</string>
+    <string name="my_addresses">My Addresses</string>
+    <string name="wishlist">Wishlist</string>
+    <string name="notifications">Notifications</string>
+    <string name="settings">Settings</string>
+    <string name="about">About</string>
+    <string name="logout">Logout</string>
+    <string name="contact_support">Contact Support</string>
+
+    <!-- General -->
+    <string name="loading">Loading...</string>
+    <string name="retry">Retry</string>
+    <string name="no_internet">No Internet Connection</string>
+    <string name="no_internet_message">Please check your internet connection and try again</string>
+    <string name="error_occurred">An error occurred</string>
+    <string name="success">Success</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="confirm">Confirm</string>
+    <string name="lkr">LKR</string>
+
+    <!-- Terms -->
+    <string name="terms_title">Terms &amp; Conditions</string>
+    <string name="terms_text">By using QuickMart, you agree to our Terms of Service and Privacy Policy. QuickMart is a product of SparkFlow Pvt Ltd. We collect and process your personal data to provide our services. Your delivery address and contact information are shared with delivery riders for order fulfillment. Payment information is processed securely through PayHere payment gateway. You may cancel orders before they are dispatched. Delivery charges are non-refundable once the rider is assigned. For any concerns, contact our support team through the app.</string>
+    <string name="i_agree">I Agree to Terms &amp; Conditions</string>
+</resources>

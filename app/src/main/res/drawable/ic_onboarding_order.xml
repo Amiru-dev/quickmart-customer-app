@@ -1,0 +1,132 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="280dp"
+    android:height="280dp"
+    android:viewportWidth="280"
+    android:viewportHeight="280">
+
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#0D4CAF50"
+        android:pathData="M140,140m-130,0a130,130 0,1 1,260 0a130,130 0,1 1,-260 0" />
+    <path
+        android:fillColor="#1A4CAF50"
+        android:pathData="M140,140m-100,0a100,100 0,1 1,200 0a100,100 0,1 1,-200 0" />
+
+    <!-- Cart Body -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M60,90 L80,90 L110,190 L220,190 L235,110 L90,110"
+        android:strokeWidth="6"
+        android:strokeColor="#4CAF50"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Cart fill -->
+    <path
+        android:fillColor="#1A4CAF50"
+        android:pathData="M90,115 L105,180 L210,180 L225,115 Z" />
+
+    <!-- Cart handle -->
+    <path
+        android:pathData="M60,90 L45,70"
+        android:strokeWidth="6"
+        android:strokeColor="#4CAF50"
+        android:strokeLineCap="round" />
+
+    <!-- Cart wheels -->
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M125,200m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M125,200m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M200,200m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M200,200m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+
+    <!-- Items in cart -->
+    <!-- Box 1 -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M110,130 L145,130 L145,170 L110,170 Z" />
+    <path
+        android:fillColor="#F57C00"
+        android:pathData="M110,130 L128,120 L163,120 L145,130 Z" />
+
+    <!-- Box 2 -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M155,125 L185,125 L185,170 L155,170 Z" />
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M155,125 L170,115 L200,115 L185,125 Z" />
+
+    <!-- Apple on top -->
+    <path
+        android:fillColor="#F44336"
+        android:pathData="M135,115m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M135,103 L138,95"
+        android:strokeWidth="2"
+        android:strokeColor="#388E3C"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M138,95 Q142,98 140,103"
+        android:strokeWidth="0" />
+
+    <!-- Promo tag -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M195,60 L240,60 C242,60 243,61 243,63 L243,83 C243,85 242,86 240,86 L195,86 L205,73 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M215,68 L235,68"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M220,76 L235,76"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+
+    <!-- Coin/Money -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M50,160m-15,0a15,15 0,1 1,30 0a15,15 0,1 1,-30 0" />
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M50,160m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M47,155 L53,155 L53,165 L47,165 Z" />
+
+    <!-- Sparkles -->
+    <path
+        android:pathData="M240,140 L240,132 M236,136 L244,136"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FF9800"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M40,100 L40,93 M36,96 L44,96"
+        android:strokeWidth="2"
+        android:strokeColor="#C8E6C9"
+        android:strokeLineCap="round" />
+
+    <!-- Dots -->
+    <path
+        android:fillColor="#C8E6C9"
+        android:pathData="M250,180m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M30,200m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#C8E6C9"
+        android:pathData="M70,60m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+</vector>

@@ -1,0 +1,93 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#0DF44336"
+        android:pathData="M100,100m-90,0a90,90 0,1 1,180 0a90,90 0,1 1,-180 0" />
+
+    <path
+        android:fillColor="#1AF44336"
+        android:pathData="M100,100m-65,0a65,65 0,1 1,130 0a65,65 0,1 1,-130 0" />
+
+    <!-- WiFi Symbol (crossed out) -->
+    <!-- Outer arc -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M60,90 Q100,50 140,90"
+        android:strokeWidth="5"
+        android:strokeColor="#BDBDBD"
+        android:strokeLineCap="round" />
+
+    <!-- Middle arc -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M72,100 Q100,70 128,100"
+        android:strokeWidth="5"
+        android:strokeColor="#BDBDBD"
+        android:strokeLineCap="round" />
+
+    <!-- Inner arc -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M85,110 Q100,90 115,110"
+        android:strokeWidth="5"
+        android:strokeColor="#BDBDBD"
+        android:strokeLineCap="round" />
+
+    <!-- Center dot -->
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M100,118m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+
+    <!-- Cross line (diagonal) -->
+    <path
+        android:pathData="M65,130 L135,65"
+        android:strokeWidth="5"
+        android:strokeColor="#F44336"
+        android:strokeLineCap="round" />
+
+    <!-- Cross line background (white border) -->
+    <path
+        android:pathData="M63,132 L137,63"
+        android:strokeWidth="9"
+        android:strokeColor="#00000000"
+        android:strokeLineCap="round" />
+
+    <!-- Sad face below -->
+    <path
+        android:fillColor="#F44336"
+        android:pathData="M88,148m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#F44336"
+        android:pathData="M112,148m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M90,162 Q100,155 110,162"
+        android:strokeWidth="2.5"
+        android:strokeColor="#F44336"
+        android:strokeLineCap="round" />
+
+    <!-- Sparkle decorations -->
+    <path
+        android:pathData="M45,65 L45,57 M41,61 L49,61"
+        android:strokeWidth="2"
+        android:strokeColor="#BDBDBD"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M160,135 L160,128 M156,131 L164,131"
+        android:strokeWidth="2"
+        android:strokeColor="#BDBDBD"
+        android:strokeLineCap="round" />
+
+    <!-- Dots -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M40,100m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M165,85m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+</vector>

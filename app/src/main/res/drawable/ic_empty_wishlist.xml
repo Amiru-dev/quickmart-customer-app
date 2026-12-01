@@ -1,0 +1,66 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#0D4CAF50"
+        android:pathData="M100,100m-90,0a90,90 0,1 1,180 0a90,90 0,1 1,-180 0" />
+
+    <path
+        android:fillColor="#1A4CAF50"
+        android:pathData="M100,100m-65,0a65,65 0,1 1,130 0a65,65 0,1 1,-130 0" />
+
+    <!-- Heart Outline -->
+    <path
+        android:fillColor="#334CAF50"
+        android:pathData="M100,145 L65,110 C50,95 50,70 70,65 C85,60 95,70 100,80 C105,70 115,60 130,65 C150,70 150,95 135,110 Z" />
+
+    <!-- Heart Inner -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M100,135 L72,107 C60,95 60,78 75,73 C87,69 95,78 100,86 C105,78 113,69 125,73 C140,78 140,95 128,107 Z" />
+
+    <!-- Shine on heart -->
+    <path
+        android:fillColor="#66FFFFFF"
+        android:pathData="M82,85 Q85,75 92,80" />
+
+    <!-- Sparkles around -->
+    <path
+        android:pathData="M55,55 L55,45 M50,50 L60,50"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FF9800"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M150,50 L150,42 M146,46 L154,46"
+        android:strokeWidth="2"
+        android:strokeColor="#FF9800"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M45,130 L45,124 M42,127 L48,127"
+        android:strokeWidth="2"
+        android:strokeColor="#C8E6C9"
+        android:strokeLineCap="round" />
+
+    <!-- Floating hearts -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M160,100 L155,95 C152,92 152,87 155,86 C157,85 159,87 160,88 C161,87 163,85 165,86 C168,87 168,92 165,95 Z" />
+    <path
+        android:fillColor="#C8E6C9"
+        android:pathData="M45,85 L42,82 C40,80 40,77 42,76 C43,76 44,77 45,78 C46,77 47,76 48,76 C50,77 50,80 48,82 Z" />
+
+    <!-- Dots -->
+    <path
+        android:fillColor="#C8E6C9"
+        android:pathData="M165,130m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#C8E6C9"
+        android:pathData="M35,100m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M170,65m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+</vector>
