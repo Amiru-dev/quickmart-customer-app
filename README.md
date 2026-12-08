@@ -15,6 +15,18 @@ An Android customer application for **QuickMart** (by SparkFlow Pvt Ltd), built 
 
 ---
 
+## Screenshots
+
+| Home | Product Detail | Cart | Checkout |
+| :---: | :---: | :---: | :---: |
+| <img src="screenshots/home.jpg" width="200" alt="Home Screen" /> | <img src="screenshots/product_detail.jpg" width="200" alt="Product Detail" /> | <img src="screenshots/cart.png" width="200" alt="Shopping Cart" /> | <img src="screenshots/checkout.png" width="200" alt="Checkout" /> |
+
+| Live Tracking | My Orders | Rate Experience | Spending Analytics |
+| :---: | :---: | :---: | :---: |
+| <img src="screenshots/order_tracking.jpg" width="200" alt="Live Order Tracking" /> | <img src="screenshots/orders.png" width="200" alt="My Orders" /> | <img src="screenshots/rating.png" width="200" alt="Rate Experience" /> | <img src="screenshots/analytics.png" width="200" alt="Spending Analytics" /> |
+
+---
+
 ## Tech Stack
 
 * **Language & Build:** Java 17, Android Gradle Plugin 8.4.0 (`minSdk 28`, `targetSdk 35`, `compileSdk 35`)
