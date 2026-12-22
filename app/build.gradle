@@ -24,7 +24,6 @@ android {
         manifestPlaceholders = [
                 MAPS_API_KEY: secretsProperties.getProperty("MAPS_API_KEY", "")
         ]
-        buildConfigField "String", "PAYHERE_MERCHANT_SECRET", "\"${secretsProperties.getProperty("PAYHERE_MERCHANT_SECRET", "")}\""
         buildConfigField "String", "BASE_URL", "\"${secretsProperties.getProperty("BASE_URL", "http://10.0.2.2:8080/api/")}\""
     }
 
